@@ -3,6 +3,10 @@ We introduce StochasticCC, a probabilistic framework that models ligand-receptor
 # Demo (Static communication using a two-sample stochastic ordering framework)
 In the following, we demonstrate how the StochasticCC is used to identify cell-cell communication at a given time point using a two-sample stochastic ordering statistic.
 
+## Maintainer
+
+Egbon, Osafu (NIH/NIEHS) <osafu.egbon@nih.gov>
+
 ## Load Demo data
 
 ```{R}
